@@ -1,0 +1,6 @@
+streamlit
+pandas
+yfinance
+statsmodels
+prophet
+# Add any other dependencies used in crew.py, e.g. yfinance, scikit-learn, etc.
